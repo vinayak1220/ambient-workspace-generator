@@ -7,6 +7,9 @@ A web-based application that creates personalized workspace environments based o
 Ambient Workspace Generator is a Python Flask web application designed to help users create a comfortable and personalized digital workspace.
 
 Users can choose different moods, weather conditions, and ambience preferences to customize their workspace experience.
+## 📸 Project Screenshot
+
+![Ambient Workspace Generator](screenshots/workspace-home.png)
 
 ## ✨ Features
 
