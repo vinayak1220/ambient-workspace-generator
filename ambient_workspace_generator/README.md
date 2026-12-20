@@ -1,40 +1,100 @@
-# Ambient Workspace Generator
+# 🌿 Ambient Workspace Generator
 
-A beginner-friendly Flask + HTML + CSS + JavaScript project. The workspace generator uses rule-based UI logic; no AI API key is needed.
+A web-based application that creates personalized workspace environments based on mood, weather, and time of day.
 
-## Folder structure
+## 🚀 Project Overview
+
+Ambient Workspace Generator is a Python Flask web application designed to help users create a comfortable and personalized digital workspace.
+
+Users can choose different moods, weather conditions, and ambience preferences to customize their workspace experience.
+
+## ✨ Features
+
+- 🎨 Four mood options
+- 🌦️ Four weather environments
+- 🌅 Time-based lighting
+- 🎵 Ambience selection
+- 🌙 Dark and light themes
+- ⭐ Save and manage favourite workspaces
+- 📱 Responsive user interface
+
+## 🛠️ Technologies Used
+
+- Python
+- Flask
+- HTML
+- CSS
+- JavaScript
+
+## 📂 Project Structure
 
 ```text
 ambient_workspace_generator/
+│
 ├── app.py
 ├── requirements.txt
 ├── README.md
-├── templates/index.html
+│
+├── templates/
+│   └── index.html
+│
 └── static/
-    ├── css/style.css
-    └── js/main.js
+    ├── css/
+    │   └── style.css
+    └── js/
+        └── main.js
 ```
 
-## Run in VS Code (Windows)
+## ⚙️ Installation and Setup
 
-1. Extract the ZIP and open the `ambient_workspace_generator` folder in VS Code (**File → Open Folder**).
-2. Open **Terminal → New Terminal**.
-3. Create a virtual environment: `py -m venv venv`
-4. Activate it in PowerShell: `.\venv\Scripts\Activate.ps1` (or in Command Prompt: `venv\Scripts\activate.bat`).
-5. Install Flask: `python -m pip install -r requirements.txt`
-6. Start the app: `python app.py`
-7. Open `http://127.0.0.1:5000` in your browser.
-8. Stop the server with **Ctrl+C** in the terminal.
+1. Clone the repository:
 
-## Features
-- Focus, Relax, Creative and Study moods.
-- Rainy, Forest, Sunny and Night surroundings.
-- Morning, Afternoon, Evening and Night lighting choices.
-- Background ambience selection.
-- Flask `/generate` route returns the matching preset as JSON.
-- JavaScript updates the preview without reloading the page.
-- Dark/light theme toggle.
-- Save, reload and remove favorites using browser LocalStorage.
+```bash
+git clone https://github.com/vinayak1220/ambient-workspace-generator.git
+```
 
-The ambience dropdown is a setting label only; it does not stream audio. Favorites are stored in the current browser, not in a server database. Flask's built-in server is for development.
-Project Status: Successfully uploaded to GitHub.
+2. Open the project folder:
+
+```bash
+cd ambient-workspace-generator
+```
+
+3. Create a virtual environment:
+
+```bash
+python -m venv venv
+```
+
+4. Activate the environment on Windows:
+
+```bash
+venv\Scripts\activate
+```
+
+5. Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+6. Run the application:
+
+```bash
+python app.py
+```
+
+7. Open your browser and visit:
+
+```text
+http://127.0.0.1:5000
+```
+
+## 🎯 Project Objective
+
+To create a simple and interactive web application that allows users to personalize their workspace environment and improve their digital working experience.
+
+## 👨‍💻 Developed By
+
+Vinayak Hanumant Hosur
+
+BCA Graduate | Aspiring Python Full Stack Developer
