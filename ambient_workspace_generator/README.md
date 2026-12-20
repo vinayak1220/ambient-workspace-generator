@@ -37,3 +37,4 @@ ambient_workspace_generator/
 - Save, reload and remove favorites using browser LocalStorage.
 
 The ambience dropdown is a setting label only; it does not stream audio. Favorites are stored in the current browser, not in a server database. Flask's built-in server is for development.
+Project Status: Successfully uploaded to GitHub.
