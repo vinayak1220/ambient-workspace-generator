@@ -101,3 +101,6 @@ To create a simple and interactive web application that allows users to personal
 Vinayak Hanumant Hosur
 
 BCA Graduate | Aspiring Python Full Stack Developer
+## Future Improvements
+
+- Add more workspace customization options.
